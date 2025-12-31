@@ -1,7 +1,7 @@
 # dd1750_core.py
 # HARD-STABLE CORE — DO NOT EDIT SYMBOL NAMES
 # Version: 2025-12-31.STABLE
-
+__VERSION__ = "2025-12-31.v4-stable"
 import re
 import fitz  # PyMuPDF
 
